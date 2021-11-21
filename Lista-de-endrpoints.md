@@ -4,14 +4,14 @@
 
 Actualización: **Versión 1.1.8** [`21.11.2021`]
 
-## ✏️ Editor de imágenes
+## Editor de imágenes
 - [GET /temp/beautiful](#)
 
-## 😎 Filtros
+## Filtros
 - [GET /temp/beautiful](#)
 
-## 📚 Información
+## Información
 - [GET /temp/beautiful](#)
 
-## 👾 Misc
+## Misc
 - [GET /temp/beautiful](#)
