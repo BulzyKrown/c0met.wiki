@@ -1,6 +1,8 @@
 # Comet API
 Mejora de Nanite API
 
+<img align="right" src="https://c0met.xyz/assets/img/icon.png" width="200">
+
 ## ¡Bienvenido!
 Para que puedas usar nuestros servicios disponemos de dos modos, **Rest client** y **NPM** los cuales están descritos más abajo. Espero que disfrute de la API. :D
 
