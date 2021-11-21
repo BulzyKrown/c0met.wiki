@@ -4,14 +4,50 @@
 
 Actualización: **Versión 1.1.8** [`21.11.2021`]
 
+
+## Generar token
+- [GET /temp](#)
+
 ## Editor de imágenes
-- [GET /temp/beautiful](#)
+- [GET /imgedit/amiajoke](#)
+- [GET /imgedit/beautiful](#)
+- [GET /imgedit/beautiful2](#)
+- [GET /imgedit/concierge](#)
+- [GET /imgedit/challenger](#)
+- [GET /imgedit/delete](#)
+- [GET /imgedit/darling](#)
+- [GET /imgedit/ed](#)
+- [GET /imgedit/peridot](#)
+- [GET /imgedit/rip](#)
+- [GET /imgedit/spin](#)
+- [GET /imgedit/stonk](#)
+- [GET /imgedit/notstonk](#)
+- [GET /imgedit/triggered](#)
 
 ## Filtros
-- [GET /temp/beautiful](#)
+- [GET /imgedit/blur](#)
+- [GET /imgedit/border](#)
+- [GET /imgedit/convultional](#)
+- [GET /imgedit/flip](#)
+- [GET /imgedit/glitch](#)
+- [GET /imgedit/grayscale](#)
+- [GET /imgedit/invert_grayscale](#)
+- [GET /imgedit/invert](#)
+- [GET /imgedit/pencil_shading](#)
+- [GET /imgedit/pixel](#)
+- [GET /imgedit/Sepia](#)
+- [GET /imgedit/tint](#)
+- [GET /imgedit/color](#)
 
 ## Información
-- [GET /temp/beautiful](#)
+- [GET /information/lyrics](#)
+- [GET /information/mcserver](#)
+- [GET /information/precolor](#)
+- [GET /information/yt](#)
 
 ## Misc
-- [GET /temp/beautiful](#)
+- [GET /misc/ai](#)
+- [GET /misc/base64](#)
+- [GET /misc/bynary](#)
+- [GET /misc/sw](#)
+- [GET /misc/zalgo](#)
