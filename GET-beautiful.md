@@ -39,3 +39,6 @@ client.on('message', async (msg) => {
 
 });
 ```
+
+Respuesta (200): 
+![Nashe](https://cdn.discordapp.com/attachments/778000962488369224/912079968861827112/assets2F-Li-cLP6GBOqG692kjVN2F-M_r3jjvV2FPsmbeV55b2F-M_rEfzJyfBJNXaEOWSU2Fbeautiful.png)
