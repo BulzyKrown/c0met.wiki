@@ -52,7 +52,7 @@ A diferencia del método **Rest Client**, este usa otro tipo de token, uno que e
 
 ![Imagen de ejemplo](https://cdn.discordapp.com/attachments/778000962488369224/912028999994204260/assets2F-Li-cLP6GBOqG692kjVN2F-M_jm5-c3lSJfYIg7QMO2F-M_jxIj5Eyd0zar8F-OB2FToken.png)
 
-#### Ejemplo de uso:
+### Ejemplo de uso:
 ```js
 const Discord = require ('discord.js');
 const client  = new Discord.Client();
