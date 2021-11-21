@@ -15,3 +15,15 @@ Para realizar peticiones HTTP requerira de algún **wrapper:**
 - [node-fetch](https://www.npmjs.com/package/node-fetch)
 - [node-superfetch](https://www.npmjs.com/package/node-superfetch)
 - [superagent](https://www.npmjs.com/package/superagent)
+
+### Ejemplo con node-fetch
+```js
+const { get } = require('node-superfetch');
+
+const { body } = await get('https://com3t.xyz/imgedit/glitch').set('Token', 'tu token');
+```
+
+### Token
+En este apartado, sabrás como conseguir el **Token** que se necesita para usar la api de esta manera.
+
+> ⚠️ Existe un **endpoint** que entrega un **token**, ten en cuenta que ese token que se entrega **NO ES EL TOKEN QUE TE DA ACCESO A LA API**
