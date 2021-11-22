@@ -5,10 +5,10 @@ Generar una imagen con un mansaje que diga **"¿Soy un chiste para ti?"**.
 
 # Parametros
 
-|Query / Header|Nombre|Tipo|
-|--|--|--|
-|Query|avatar|String|
-|Header|Token|String|
+|Query / Header|Nombre|Tipo|Requerido|
+|--|--|--|--|
+|Query|avatar|String|true|
+|Header|Token|String|true|
 
 # Respuesta
 - 🟢**200**: OK, Retorna Buffer de la imagen.

@@ -6,7 +6,7 @@ Actualización: **Versión 1.1.8** [`21.11.2021`]
 
 
 ## Generar token
-- [GET /temp](#)
+- [GET /temp](https://github.com/BulzyKrown/c0met/wiki/GET-temp)
 
 ## Editor de imágenes
 - [GET /imgedit/amiajoke](https://github.com/BulzyKrown/c0met/wiki/GET-amiajoke)
@@ -25,29 +25,29 @@ Actualización: **Versión 1.1.8** [`21.11.2021`]
 - GET /imgedit/triggered
 
 ## Filtros
-- [GET /imgedit/blur](#)
-- [GET /imgedit/border](#)
-- [GET /imgedit/convultional](#)
-- [GET /imgedit/flip](#)
-- [GET /imgedit/glitch](#)
-- [GET /imgedit/grayscale](#)
-- [GET /imgedit/invert_grayscale](#)
-- [GET /imgedit/invert](#)
-- [GET /imgedit/pencil_shading](#)
-- [GET /imgedit/pixel](#)
-- [GET /imgedit/Sepia](#)
-- [GET /imgedit/tint](#)
-- [GET /imgedit/color](#)
+- GET /imgedit/blur
+- GET /imgedit/border
+- GET /imgedit/convultional
+- GET /imgedit/flip
+- GET /imgedit/glitch
+- GET /imgedit/grayscale
+- GET /imgedit/invert_grayscale
+- GET /imgedit/invert
+- GET /imgedit/pencil_shading
+- GET /imgedit/pixel
+- GET /imgedit/Sepia
+- GET /imgedit/tint
+- GET /imgedit/color
 
 ## Información
-- [GET /information/lyrics](#)
-- [GET /information/mcserver](#)
-- [GET /information/precolor](#)
-- [GET /information/yt](#)
+- GET /information/lyrics
+- GET /information/mcserver
+- GET /information/precolor
+- GET /information/yt
 
 ## Misc
-- [GET /misc/ai](#)
-- [GET /misc/base64](#)
-- [GET /misc/bynary](#)
-- [GET /misc/sw](#)
-- [GET /misc/zalgo](#)
+- GET /misc/ai
+- GET /misc/base64
+- GET /misc/bynary
+- GET /misc/sw
+- GET /misc/zalgo
