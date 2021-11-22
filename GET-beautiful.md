@@ -1,5 +1,5 @@
 ```md
-GET gfycats/{id}/captions
+GET imgedit/beautiful
 ```
 Muestra al **Tío Stan** de Gravity Falls adorándote.
 
