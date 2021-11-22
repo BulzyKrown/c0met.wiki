@@ -18,7 +18,7 @@ Actualización: **Versión 1.1.8** [`21.11.2021`]
 - [GET /imgedit/darling](https://github.com/BulzyKrown/c0met/wiki/GET-darling)
 - [GET /imgedit/ed](https://github.com/BulzyKrown/c0met/wiki/GET-ed)
 - [GET /imgedit/peridot](https://github.com/BulzyKrown/c0met/wiki/GET-peridot)
-- [GET /imgedit/rip](https://github.com/BulzyKrown/c0met/wiki/GET-peridot)
+- [GET /imgedit/rip](https://github.com/BulzyKrown/c0met/wiki/GET-rip)
 - GET /imgedit/spin
 - GET /imgedit/stonk
 - GET /imgedit/notstonk
