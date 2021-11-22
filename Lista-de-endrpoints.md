@@ -9,9 +9,9 @@ Actualización: **Versión 1.1.8** [`21.11.2021`]
 - [GET /temp](#)
 
 ## Editor de imágenes
-- GET /imgedit/amiajoke
+- [GET /imgedit/amiajoke](https://github.com/BulzyKrown/c0met/wiki/GET-amiajoke)
 - [GET /imgedit/beautiful](https://github.com/BulzyKrown/c0met/wiki/GET-beautiful)
-- GET /imgedit/beautiful2
+- [GET /imgedit/beautiful2](https://github.com/BulzyKrown/c0met/wiki/GET-beautiful2)
 - GET /imgedit/concierge
 - GET /imgedit/challenger
 - GET /imgedit/delete
