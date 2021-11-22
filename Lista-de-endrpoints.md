@@ -14,11 +14,11 @@ Actualización: **Versión 1.1.8** [`21.11.2021`]
 - [GET /imgedit/beautiful2](https://github.com/BulzyKrown/c0met/wiki/GET-beautiful2)
 - [GET /imgedit/concierge](https://github.com/BulzyKrown/c0met/wiki/GET-concierge)
 - [GET /imgedit/challenger](https://github.com/BulzyKrown/c0met/wiki/GET-challenger)
-- GET /imgedit/delete
-- GET /imgedit/darling
-- GET /imgedit/ed
-- GET /imgedit/peridot
-- GET /imgedit/rip
+- [GET /imgedit/delet](https://github.com/BulzyKrown/c0met/wiki/GET-delet)  
+- [GET /imgedit/darling](https://github.com/BulzyKrown/c0met/wiki/GET-darling)
+- [GET /imgedit/ed](https://github.com/BulzyKrown/c0met/wiki/GET-ed)
+- [GET /imgedit/peridot](https://github.com/BulzyKrown/c0met/wiki/GET-peridot)
+- [GET /imgedit/rip](https://github.com/BulzyKrown/c0met/wiki/GET-peridot)
 - GET /imgedit/spin
 - GET /imgedit/stonk
 - GET /imgedit/notstonk

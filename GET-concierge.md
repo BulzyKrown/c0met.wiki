@@ -33,7 +33,8 @@ client.on('message', async (msg) => {
 
 	if (msg.content == 'concierge') {
 
-		let img = await Comet.Concierge(msg.author.displayAvatarURL({ format: 'png' }));
+		let img = await Comet.Concierge(msg.author.displayAvatarURL({ format: 'png' }), 
+		'https://cdn.discordapp.com/attachments/844006142824546332/912362291335401492/tumblr_3961c7d5765d8a860723cd6efe34d544_65c63425_540.jpg');
 		msg.channel.send(new Discord.MessageAttachment(img, 'comet.png'));
 
 	}
