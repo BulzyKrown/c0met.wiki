@@ -7,8 +7,8 @@ Genera una imagen tipo **meme**.
 
 |Query / Header|Nombre|Tipo|Requerido|
 |--|--|--|--|
-|Query|avatar|String|true|
 |Header|Token|String|true|
+|Query|avatar|String|true|
 
 # Respuesta
 - 🟢**200**: OK, Retorna Buffer de la imagen.
