@@ -19,7 +19,7 @@ Generar una imagen con un mansaje que diga **"¿Soy un chiste para ti?"**.
 ## Petición directa
 ```md
 curl --request GET \
-  --url 'https://c0met.xyz/imgedit/beautiful?avatar=https://cdn.discordapp.com/avatars/401946440332476426/a_12f282fc05d08ed65dd01001731fa9f8.gif?size=4096' \
+  --url 'https://c0met.xyz/imgedit/amiajoke?avatar=https://cdn.discordapp.com/avatars/401946440332476426/a_12f282fc05d08ed65dd01001731fa9f8.gif?size=4096' \
   --header 'Token: TU-TOKEN-TEMPORAL'
 ```
 ## NPM
