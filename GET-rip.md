@@ -7,10 +7,11 @@ Genera una imagen de una tumba con el mensaje que quieras.
 
 |Query / Header|Nombre|Tipo|Requerido|
 |--|--|--|--|
-|Header|Token|String|true|
-|Query|avatar|String|true|
-|Query|name|String|false|
-|Query|year|String|false|
+|Header|Token|String|✅|
+|Query|avatar|String|✅|
+|Query|name|String|❌|
+|Query|year|String|❌|
+
 
 # Respuesta
 - 🟢**200**: OK, Retorna Buffer de la imagen.

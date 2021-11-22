@@ -7,9 +7,9 @@ A partir de dos imágenes, genere un de tipo conserjería.
 
 |Query / Header|Nombre|Tipo|Requerido|
 |--|--|--|--|
-|Header|Token|String|true|
-|Query|avatar1|String|true|
-|Query|avatar2|String|true|
+|Header|Token|String|✅|
+|Query|avatar1|String|✅|
+|Query|avatar2|String|✅|
 
 # Respuesta
 - 🟢**200**: OK, Retorna Buffer de la imagen.

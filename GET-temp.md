@@ -7,7 +7,7 @@ Genera un token temporal para usar la API.
 
 |Query / Header|Nombre|Tipo|Requerido|
 |--|--|--|--|
-|Header|Token|String|true
+|Header|Token|String|✅|
 
 # Respuesta
 - 🟢**200**: OK, Retorna Buffer de la imagen.

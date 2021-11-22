@@ -7,8 +7,8 @@ Genera una imagen eliminando la foto que añadas como **imput**.
 
 |Query / Header|Nombre|Tipo|Requerido|
 |--|--|--|--|
-|Header|Token|String|true|
-|Query|avatar|String|true|
+|Header|Token|String|✅|
+|Query|avatar|String|✅|
 
 # Respuesta
 - 🟢**200**: OK, Retorna Buffer de la imagen.

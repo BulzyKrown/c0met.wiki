@@ -7,8 +7,9 @@ Generar una imagen con un mansaje que diga **"¿Soy un chiste para ti?"**.
 
 |Query / Header|Nombre|Tipo|Requerido|
 |--|--|--|--|
-|Header|Token|String|true|
-|Query|avatar|String|true|
+|Header|Token|String|✅|
+|Query|avatar|String|✅|
+
 
 # Respuesta
 - 🟢**200**: OK, Retorna Buffer de la imagen.
