@@ -1,0 +1,21 @@
+# Lista de endpoints disponibles
+¡Bienvenido! a la sección donde encontraras la lista más actualizada de **endpoints** con respecto a la API 👯.
+`Nota`: Ten en cuenta que debes tener presente cuando se actualice el TAG de este repositorio para que tengas claro que novedad trae nuestra API.
+
+Actualización: **Versión 1.1.8** [`21.11.2021`]
+
+## Editor de imágenes
+- [GET /imgedit/amiajoke](https://github.com/BulzyKrown/c0met/wiki/GET-amiajoke)
+- [GET /imgedit/beautiful](https://github.com/BulzyKrown/c0met/wiki/GET-beautiful)
+- [GET /imgedit/beautiful2](https://github.com/BulzyKrown/c0met/wiki/GET-beautiful2)
+- [GET /imgedit/concierge](https://github.com/BulzyKrown/c0met/wiki/GET-concierge)
+- [GET /imgedit/challenger](https://github.com/BulzyKrown/c0met/wiki/GET-challenger)
+- [GET /imgedit/delet](https://github.com/BulzyKrown/c0met/wiki/GET-delet)  
+- [GET /imgedit/darling](https://github.com/BulzyKrown/c0met/wiki/GET-darling)
+- [GET /imgedit/ed](https://github.com/BulzyKrown/c0met/wiki/GET-ed)
+- [GET /imgedit/peridot](https://github.com/BulzyKrown/c0met/wiki/GET-peridot)
+- [GET /imgedit/rip](https://github.com/BulzyKrown/c0met/wiki/GET-rip)
+- [GET /imgedit/spin](https://github.com/BulzyKrown/c0met/wiki/GET-spin)
+- [GET /imgedit/stonk](https://github.com/BulzyKrown/c0met/wiki/GET-stonk)
+- [GET /imgedit/notstonk](https://github.com/BulzyKrown/c0met/wiki/GET-notstonk)
+- [GET /imgedit/triggered](https://github.com/BulzyKrown/c0met/wiki/GET-triggered)
