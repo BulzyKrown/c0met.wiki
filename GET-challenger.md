@@ -1,7 +1,7 @@
 ```md
 GET imgedit/challenger
 ```
-Generar una imagen de SMB Ultimate, presenciando un "Challenger".
+Basado en el meme de Super Smash Bros Ultimate, llega **"Challenger"**.
 
 # Parametros
 

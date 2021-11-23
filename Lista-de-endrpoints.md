@@ -19,10 +19,10 @@ Actualización: **Versión 1.1.8** [`21.11.2021`]
 - [GET /imgedit/ed](https://github.com/BulzyKrown/c0met/wiki/GET-ed)
 - [GET /imgedit/peridot](https://github.com/BulzyKrown/c0met/wiki/GET-peridot)
 - [GET /imgedit/rip](https://github.com/BulzyKrown/c0met/wiki/GET-rip)
-- GET /imgedit/spin
-- GET /imgedit/stonk
-- GET /imgedit/notstonk
-- GET /imgedit/triggered
+- [GET /imgedit/spin](https://github.com/BulzyKrown/c0met/wiki/GET-spin)
+- [GET /imgedit/stonk](https://github.com/BulzyKrown/c0met/wiki/GET-stonk)
+- [GET /imgedit/notstonk](https://github.com/BulzyKrown/c0met/wiki/GET-notstonk)
+- [GET /imgedit/triggered](https://github.com/BulzyKrown/c0met/wiki/GET-triggered)
 
 ## Filtros
 - GET /imgedit/blur
