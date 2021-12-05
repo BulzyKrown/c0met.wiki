@@ -2,7 +2,7 @@
 ¡Bienvenido! a la sección donde encontraras la lista más actualizada de **endpoints** con respecto a la API 👯.
 `Nota`: Ten en cuenta que debes tener presente cuando se actualice el TAG de este repositorio para que tengas claro que novedad trae nuestra API.
 
-Actualización: **Versión 1.1.8** [`21.11.2021`]
+Actualización: **Versión 1.1.8** [`05.12.2021`]
 
 
 ## Generar token
@@ -25,8 +25,8 @@ Actualización: **Versión 1.1.8** [`21.11.2021`]
 - [GET /imgedit/triggered](https://github.com/BulzyKrown/c0met/wiki/GET-triggered)
 
 ## Filtros
-- GET /imgedit/blur
-- GET /imgedit/border
+- [GET /imgedit/blur](https://github.com/BulzyKrown/c0met/wiki/GET-blur)
+- [GET /imgedit/border](https://github.com/BulzyKrown/c0met/wiki/GET-border)
 - GET /imgedit/convultional
 - GET /imgedit/flip
 - GET /imgedit/glitch

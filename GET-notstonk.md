@@ -1,6 +1,7 @@
 ```md
 GET imgedit/nstonk
 ```
+
 Genera una imagen del "meme" Stonk, pero la versión malarda(not stonk).
 
 # Parametros
