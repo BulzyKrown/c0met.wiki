@@ -7,7 +7,7 @@ Actualización: **Versión 1.1.8** [`05.12.2021`]
 ## Filtro de imágenes
 - [GET /imgedit/blur](https://github.com/BulzyKrown/c0met/wiki/GET-blur)
 - [GET /imgedit/border](https://github.com/BulzyKrown/c0met/wiki/GET-border)
-- GET /imgedit/convultional
+- [GET /imgedit/convultional](https://github.com/BulzyKrown/c0met/wiki/GET-convultional)
 - GET /imgedit/flip
 - GET /imgedit/glitch
 - GET /imgedit/grayscale
