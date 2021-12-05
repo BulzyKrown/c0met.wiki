@@ -16,6 +16,8 @@ GET imgedit/convultional
 
 # Ejemplo
 
+Documentate para más detalles: [Aquí](https://docs.gimp.org/2.8/en/plug-in-convmatrix.html)
+
 ## Petición directa
 ```md
 curl --request GET \
