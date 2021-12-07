@@ -43,6 +43,7 @@ Actualización: **Versión 1.1.8** [`05.12.2021`]
 - GET /information/mcserver
 - GET /information/precolor
 - GET /information/yt
+- GET /information/color
 
 ## Misc
 - GET /misc/ai

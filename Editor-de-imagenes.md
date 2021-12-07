@@ -2,8 +2,6 @@
 ¡Bienvenido! a la sección donde encontraras la lista más actualizada de **endpoints** con respecto a la API 👯.
 `Nota`: Ten en cuenta que debes tener presente cuando se actualice el TAG de este repositorio para que tengas claro que novedad trae nuestra API.
 
-Actualización: **Versión 1.1.8** [`05.12.2021`]
-
 ## Editor de imágenes
 - [GET /imgedit/amiajoke](https://github.com/BulzyKrown/c0met/wiki/GET-amiajoke)
 - [GET /imgedit/beautiful](https://github.com/BulzyKrown/c0met/wiki/GET-beautiful)
