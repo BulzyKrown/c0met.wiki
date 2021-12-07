@@ -32,8 +32,8 @@ client.on('message', async (msg) => {
 
 	if (msg.content == 'lyric') {
 
-		let img = await Comet.Lyrics('bad habits');
-		msg.channel.send(new Discord.MessageAttachment(img, 'comet.gif'));
+		let lyric = await Comet.Lyrics('bad habits');
+		msg.channel.send(lyric);
 
 	}
 

@@ -39,11 +39,12 @@ Actualización: **Versión 1.1.8** [`05.12.2021`]
 - [GET /imgedit/tint](https://github.com/BulzyKrown/c0met/wiki/GET-tint)
 
 ## Información
-- GET /information/lyrics
-- GET /information/mcserver
-- GET /information/precolor
-- GET /information/yt
-- GET /information/color
+- [GET /imgedit/lyrics](https://github.com/BulzyKrown/c0met/wiki/GET-lyrics)
+- [GET /imgedit/mcserver](https://github.com/BulzyKrown/c0met/wiki/GET-mcserver)
+- [GET /imgedit/precolor](https://github.com/BulzyKrown/c0met/wiki/GET-precolor)
+- [GET /imgedit/yt](https://github.com/BulzyKrown/c0met/wiki/GET-yt)
+- [GET /imgedit/color](https://github.com/BulzyKrown/c0met/wiki/GET-color)
+- [GET /imgedit/screenshot](https://github.com/BulzyKrown/c0met/wiki/GET-screenshot)
 
 ## Misc
 - GET /misc/ai
