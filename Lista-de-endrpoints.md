@@ -36,7 +36,7 @@ Actualización: **Versión 1.1.8** [`05.12.2021`]
 - [GET /imgedit/pencil_shading](https://github.com/BulzyKrown/c0met/wiki/GET-pencil_shading)
 - [GET /imgedit/pixel](https://github.com/BulzyKrown/c0met/wiki/GET-pixel)
 - [GET /imgedit/sepia](https://github.com/BulzyKrown/c0met/wiki/GET-sepia)
-- [GET /imgedit/GET-tint](https://github.com/BulzyKrown/c0met/wiki/GET-tint)
+- [GET /imgedit/tint](https://github.com/BulzyKrown/c0met/wiki/GET-tint)
 
 ## Información
 - GET /information/lyrics
