@@ -19,7 +19,7 @@ Genera una imagen con efecto Triggered
 ## Petición directa
 ```md
 curl --request GET \
-  --url 'https://c0met.xyz/imgedit/triggered?avatar=https://cdn.discordapp.com/avatars/401946440332476426/a_12f282fc05d08ed65dd01001731fa9f8.gif?size=4096' \
+  --url 'https://c0met.xyz/imgedit/triggered?avatar=https://cdn.discordapp.com/attachments/862319744987037736/917634980019052614/c4249b3c5acf3f537b025bb0359a8731.png?size=4096' \
   --header 'Token: TU-TOKEN-TEMPORAL'
 ```
 ## NPM

@@ -22,7 +22,7 @@ Genera una imagen de una tumba con el mensaje que quieras.
 ## Petición directa
 ```md
 curl --request GET \
-  --url 'https://c0met.xyz/imgedit/rip?avatar=https%3A%2F%2Fcdn.discordapp.com%2Favatars%2F398321973404368927%2Fa_42c43332dfe8f84adea17581695476d0.gif%3Fsize%3D4096&name=hyuu&year=2019-2021' \
+  --url 'https://c0met.xyz/imgedit/rip?avatar=https://cdn.discordapp.com/attachments/862319744987037736/917634980019052614/c4249b3c5acf3f537b025bb0359a8731.png&name=hyuu&year=2019-2021' \
   --header 'Token: TU-TOKEN-TEMPORAL'
 ```
 ## NPM

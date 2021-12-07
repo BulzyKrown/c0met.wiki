@@ -8,9 +8,9 @@ Actualización: **Versión 1.1.8** [`05.12.2021`]
 - [GET /imgedit/blur](https://github.com/BulzyKrown/c0met/wiki/GET-blur)
 - [GET /imgedit/border](https://github.com/BulzyKrown/c0met/wiki/GET-border)
 - [GET /imgedit/convultional](https://github.com/BulzyKrown/c0met/wiki/GET-convultional)
-
-- GET /imgedit/glitch
-- GET /imgedit/grayscale
+- [GET /imgedit/flip](https://github.com/BulzyKrown/c0met/wiki/GET-flip)
+- [GET /imgedit/glitch](https://github.com/BulzyKrown/c0met/wiki/GET-glitch)
+- [GET /imgedit/grayscale](https://github.com/BulzyKrown/c0met/wiki/GET-grayscale)
 - GET /imgedit/invert_grayscale
 - GET /imgedit/invert
 - GET /imgedit/pencil_shading

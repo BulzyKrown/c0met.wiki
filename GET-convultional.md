@@ -21,7 +21,7 @@ Documentate para más detalles: [Aquí](https://docs.gimp.org/2.8/en/plug-in-con
 ## Petición directa
 ```md
 curl --request GET \
-  --url 'https://c0met.xyz/imgedit/convolutional?avatar=https%3A%2F%2Fcdn.discordapp.com%2Favatars%2F461071138127347713%2F644d79a4211da2e1cd6fe465f56f8c04.png%3Fsize%3D4096&filter=0%2C1%2C0%2C1%2C-4%2C1%2C0%2C1%2C0' \
+  --url 'https://c0met.xyz/imgedit/convolutional?avatar=https://cdn.discordapp.com/attachments/862319744987037736/917634980019052614/c4249b3c5acf3f537b025bb0359a8731.png?size=4096&filter=0%2C1%2C0%2C1%2C-4%2C1%2C0%2C1%2C0' \
   --header 'Token: TU-TOKEN-TEMPORAL'
 ```
 ## NPM

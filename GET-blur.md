@@ -19,7 +19,7 @@ GET imgedit/blur
 ## Petición directa
 ```md
 curl --request GET \
-  --url 'https://c0met.xyz/imgedit/blur?avatar=https://cdn.discordapp.com/attachments/800530430301306882/916899333771788318/9k.png&count=100' \
+  --url 'https://c0met.xyz/imgedit/blur?avatar=https://cdn.discordapp.com/attachments/862319744987037736/917634980019052614/c4249b3c5acf3f537b025bb0359a8731.png&count=100' \
   --header 'Token: TU-TOKEN-TEMPORAL'
 ```
 ## NPM

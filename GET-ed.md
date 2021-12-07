@@ -20,7 +20,7 @@ Sobre la base de dos imágenes, entregue una con el tipo ED
 ## Petición directa
 ```md
 curl --request GET \
-  --url 'https://c0met.xyz/imgedit/ed?avatar1=https%3A%2F%2Fcdn.discordapp.com%2Favatars%2F398321973404368927%2Fa_42c43332dfe8f84adea17581695476d0.gif%3Fsize%3D4096&avatar2=%20%20%20%20https%3A%2F%2Fcdn.discordapp.com%2Fattachments%2F844006142824546332%2F912362291335401492%2Ftumblr_3961c7d5765d8a860723cd6efe34d544_65c63425_540.jpg&=' \
+  --url 'https://c0met.xyz/imgedit/ed?avatar1=https://cdn.discordapp.com/attachments/862319744987037736/917634980019052614/c4249b3c5acf3f537b025bb0359a8731.png&avatar2=https://cdn.discordapp.com/attachments/862319744987037736/917634980019052614/c4249b3c5acf3f537b025bb0359a8731.png&=' \
   --header 'Token: TU-TOKEN-TEMPORAL'
 ```
 ## NPM
