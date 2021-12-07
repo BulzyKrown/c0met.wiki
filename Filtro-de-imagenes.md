@@ -11,10 +11,9 @@ Actualización: **Versión 1.1.8** [`05.12.2021`]
 - [GET /imgedit/flip](https://github.com/BulzyKrown/c0met/wiki/GET-flip)
 - [GET /imgedit/glitch](https://github.com/BulzyKrown/c0met/wiki/GET-glitch)
 - [GET /imgedit/grayscale](https://github.com/BulzyKrown/c0met/wiki/GET-grayscale)
-- GET /imgedit/invert_grayscale
-- GET /imgedit/invert
-- GET /imgedit/pencil_shading
-- GET /imgedit/pixel
-- GET /imgedit/Sepia
-- GET /imgedit/tint
-- GET /imgedit/color
+- [GET /imgedit/invert_grayscale](https://github.com/BulzyKrown/c0met/wiki/GET-invert_grayscale)
+- [GET /imgedit/invert](https://github.com/BulzyKrown/c0met/wiki/GET-invert)
+- [GET /imgedit/pencil_shading](https://github.com/BulzyKrown/c0met/wiki/GET-pencil_shading)
+- [GET /imgedit/pixel](https://github.com/BulzyKrown/c0met/wiki/GET-pixel)
+- [GET /imgedit/sepia](https://github.com/BulzyKrown/c0met/wiki/GET-sepia)
+- [GET /imgedit/GET-tint](https://github.com/BulzyKrown/c0met/wiki/GET-tint)
