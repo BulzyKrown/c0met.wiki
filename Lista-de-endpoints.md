@@ -47,8 +47,9 @@ Actualización: **Versión 1.1.8** [`05.12.2021`]
 - [GET /imgedit/screenshot](https://github.com/BulzyKrown/c0met/wiki/GET-screenshot)
 
 ## Misc
-- GET /misc/ai
-- GET /misc/base64
-- GET /misc/bynary
-- GET /misc/sw
-- GET /misc/zalgo
+- [GET /imgedit/blur](https://github.com/BulzyKrown/c0met/wiki/GET-blur)
+- [GET /imgedit/ai](https://github.com/BulzyKrown/c0met/wiki/GET-ai)
+- [GET /imgedit/base64](https://github.com/BulzyKrown/c0met/wiki/GET-base64)
+- [GET /imgedit/binary](https://github.com/BulzyKrown/c0met/wiki/GET-binary)
+- [GET /moderation/sw](https://github.com/BulzyKrown/c0met/wiki/GET-sw)
+- [GET /moderation/zalgo](https://github.com/BulzyKrown/c0met/wiki/GET-zalgo)
